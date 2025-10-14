@@ -1,0 +1,57 @@
+.container_card{
+    height: 100%;
+    width: 1000px;
+    border-radius: 15px;
+    box-shadow: -4px 4px 8px rgba(0, 0, 0, 0.1), 4px 4px 8px rgba(0, 0, 0, 0.1);;
+    overflow: hidden;
+}
+
+.img_profile{
+    background-color:cyan;
+    height: 150px;
+}
+
+.img_profile img{
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    margin: 50px;
+    object-fit: cover;
+    object-position: center top;
+    border: 8px solid white;
+    position: relative;
+    top: 35px;
+}
+.body_profile{
+    margin: 260px 58px 0;
+    font-family: sans-serif;
+    color: gray;
+}
+.body_profile h1{
+    font-size: 50px;
+    color: rgb(87, 87, 87);
+}
+.body_profile h2{
+    font-size: 30px;
+    font-weight: none;
+}
+.body_profile p{
+    font-size: 28px;
+    font-weight: none;
+}
+.btn_profile button{
+    margin: 30px 58px;
+    padding: 20px 40px;
+    font-size: 28px;
+    color: rgb(87, 87, 87);
+    border: none;
+    background-color: rgb(247, 247, 247);
+    border-radius: 10px;
+}
+.btn_profile button:hover{
+    background-color: cyan;
+    color: white;
+    cursor: pointer;
+}
+
+
